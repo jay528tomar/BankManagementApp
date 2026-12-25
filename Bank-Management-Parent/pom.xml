@@ -18,6 +18,8 @@
 	<modules>
 		<module>../config.server</module>
 		<module>../api-gateway</module>
+		<module>../auth-service</module>
+
 
 	</modules>
 
